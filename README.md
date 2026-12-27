@@ -1,40 +1,59 @@
-# Git Courier — SSH vs HTTPS
+<div align="center">
 
-An interactive browser-based game that teaches you how Git protocols actually work. Play through concept cards and quizzes to build a solid mental model of SSH, HTTPS, and the GitHub CLI.
+<img src="docs/screenshot.png" alt="Git Courier: the first level, explaining how code moves between your machine and origin" width="880">
 
-**[Play it live →](https://arnlaugsson.github.io/git-protocols-game/)**
+# Git Courier
+
+**Learn how SSH and HTTPS deliver your code, by playing.**
+
+You've just been hired at GitShip Inc., where code travels between developers and servers
+all day. Learn the delivery routes over 12 short levels, and finally understand what
+happens when you `git push`.
+
+![12 levels](https://img.shields.io/badge/levels-12-9c82e6?style=flat-square)
+![Runs in the browser](https://img.shields.io/badge/runs%20in-the%20browser-6e8ff0?style=flat-square)
+![No dependencies](https://img.shields.io/badge/dependencies-none-3fbf86?style=flat-square)
+
+### [Play it now →](https://arnlaugsson.github.io/git-protocols-game/)
+
+</div>
+
+---
 
 ## What you'll learn
 
-- Why Git needs protocols at all — local repos, remotes, and what `origin` means
-- How SSH key authentication works (and why your private key never leaves your machine)
-- Why HTTPS with a token is safe despite "sending credentials over the wire"
-- When to use SSH vs HTTPS (spoiler: CI/CD has a clear winner)
-- How `gh auth login` works under the hood
-- The difference between git transport layers and workflow tools like `gh`
+- Why Git needs protocols at all, and what `origin` means
+- How SSH keys prove who you are without your private key leaving your machine
+- Why it's safe to send a token over HTTPS
+- When to use SSH and when to use HTTPS, including for CI/CD behind a firewall
+- What `gh auth login` does under the hood
 
-## Topics covered
+## The levels
 
-| Round | Type | Subject |
-|-------|------|---------|
-| 1 | Concept | Local repos, remotes, and `origin` |
-| 2 | Concept | SSH key pairs & challenge-response auth |
-| 3 | Quiz | SSH basics |
-| 4 | Concept | HTTPS & TLS handshake |
-| 5 | Quiz | HTTPS & token security |
-| 6 | Sort game | SSH vs HTTPS properties |
-| 7–8 | Concept + Quiz | CI/CD & firewall considerations |
-| 9–10 | Concept + Quiz | How `gh` CLI uses OAuth |
-| 11 | Quiz | Putting it all together |
+| | Level | Kind |
+| --- | --- | --- |
+| 1 | Why do you need to know this? | Story |
+| 2 | Welcome, Code Courier! | Story |
+| 3 | SSH route: your personal lock and key | Interactive |
+| 4 | SSH basics | Quiz |
+| 5 | HTTPS route: the password lane | Story |
+| 6 | HTTPS basics | Quiz |
+| 7 | Sort it out! | Sorting game |
+| 8 | Spot the protocol | Challenge |
+| 9 | Real world decision | Quiz |
+| 10 | Bonus: the GitHub CLI | Story |
+| 11 | GitHub CLI | Quiz |
+| 12 | Final challenge: pick the right tool | Quiz |
 
-## Running locally
+Your level and score are saved in your browser, so you can pick up where you left off.
 
-Just open `index.html` in a browser — no build step, no dependencies.
+## Run it locally
 
-```bash
-open index.html
+The whole game is one HTML file, with no build step:
+
+```sh
+git clone https://github.com/arnlaugsson/git-protocols-game.git
+open git-protocols-game/index.html
 ```
 
-## Deploying
-
-Hosted on GitHub Pages from the `main` branch root. Any push to `main` updates the live site.
+Every push to `main` updates the live site on GitHub Pages.
