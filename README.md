@@ -57,3 +57,7 @@ open git-protocols-game/index.html
 ```
 
 Every push to `main` updates the live site on GitHub Pages.
+
+## License
+
+[MIT](LICENSE)
